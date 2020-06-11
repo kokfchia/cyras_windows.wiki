@@ -1,5 +1,9 @@
 Welcome to the cyras_windows wiki!
 
+This works for windows 10 only.
+
+Install vncviewer: [vncviewer download](https://www.realvnc.com/en/connect/download/viewer/windows/)
+
 Download the zip file from [Cyras windows zip](https://github.com/kokfchia/cyras_windows/archive/master.zip)
 Unzip it into your favorite directory.
 
